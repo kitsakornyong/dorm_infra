@@ -17,8 +17,8 @@
 aws configure
 ```
 *ระบบจะถามข้อมูล 4 ช่อง ให้กรอกดังนี้:*
-- `AWS Access Key ID`: (ใส่ Access Key ของท่าน)
-- `AWS Secret Access Key`: (ใส่ Secret Key ของท่าน)
+- `AWS Access Key ID`: (ระบุ Access Key ของผู้ตรวจ)
+- `AWS Secret Access Key`: (ระบุ Secret Access Key ของผู้ตรวจ)
 - `Default region name`: `ap-southeast-1`
 - `Default output format`: (กด Enter ข้ามได้เลย)
 
@@ -70,6 +70,12 @@ terraform destroy -auto-approve
    npm run dev
    ```
 3. กดเข้าลิงก์ [http://localhost:3001](http://localhost:3001) ผ่านเบราว์เซอร์เพื่อดูผลลัพธ์การทำงานครับ
+
+## 🌐 ลิงก์ระบบที่เปิดใช้งานจริง (Live Demo)
+เว็บไซต์สำหรับทดสอบการทำงานที่รันอยู่บนเซิร์ฟเวอร์ AWS (ผลลัพธ์จากการ Deploy):
+**URL:** [http://13.214.148.204](http://13.214.148.204)
+
+*(หมายเหตุ: ลิงก์นี้อาจใช้งานไม่ได้หากมีการรันคำสั่งทำลายระบบ (Destroy) ไปแล้ว หากเข้าไม่ได้กรุณาทำตามขั้นตอน "วิธีการ Deploy ระบบ" ด้านล่าง)*
 
 ---
 
